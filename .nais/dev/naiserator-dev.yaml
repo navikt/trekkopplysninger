@@ -1,7 +1,7 @@
 apiVersion: "nais.io/v1alpha1"
 kind: "Application"
 metadata:
-  name: skatteopplysninger
+  name: trekkopplysninger
   namespace: skatt-og-trekk
   labels:
     team: skatt-og-trekk
@@ -34,7 +34,7 @@ spec:
         - application: logging
           namespace: nais-system
   ingresses:
-    - https://skatteopplysninger.intern.dev.nav.no
+    - https://trekkopplysninger.intern.dev.nav.no
   prometheus:
     enabled: true
     path: /internal/metrics
@@ -52,5 +52,5 @@ spec:
         tier: db-f1-micro
         diskType: SSD
         databases:
-          - name: skatteopplysninger
+          - name: trekkopplysninger
             envVarPrefix: POSTGRES

@@ -1,4 +1,4 @@
-package no.nav.skatteopplysninger
+package no.nav.trekkopplysninger
 
 import io.ktor.server.application.Application
 import io.ktor.server.engine.embeddedServer

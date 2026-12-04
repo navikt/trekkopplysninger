@@ -63,5 +63,5 @@
         </else>
     </if>
 
-    <logger name="no.nav.skatteopplysninger" level="INFO"/>
+    <logger name="no.nav.trekkopplysninger" level="INFO"/>
 </configuration>

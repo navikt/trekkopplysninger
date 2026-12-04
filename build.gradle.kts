@@ -35,7 +35,7 @@ java {
 }
 
 application {
-    mainClass = "no.nav.skatteopplysninger.ApplikasjonKt"
+    mainClass = "no.nav.trekkopplysninger.ApplikasjonKt"
 }
 
 tasks.named<Test>("test") {

@@ -1,4 +1,4 @@
-package no.nav.skatteopplysninger
+package no.nav.trekkopplysninger
 
 import io.micrometer.prometheusmetrics.PrometheusConfig
 import io.micrometer.prometheusmetrics.PrometheusMeterRegistry
